@@ -1,0 +1,14 @@
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\bin\Debug\net10.0\FileAndDirectoryApp.exe
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\bin\Debug\net10.0\FileAndDirectoryApp.deps.json
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\bin\Debug\net10.0\FileAndDirectoryApp.runtimeconfig.json
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\bin\Debug\net10.0\FileAndDirectoryApp.dll
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\bin\Debug\net10.0\FileAndDirectoryApp.pdb
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.AssemblyInfoInputs.cache
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.AssemblyInfo.cs
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.csproj.CoreCompileInputs.cache
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.dll
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\refint\FileAndDirectoryApp.dll
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.pdb
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\FileAndDirectoryApp.genruntimeconfig.cache
+C:\Users\karin\OneDrive\Escritorio\byui_.net\FileAndDirectoryApp\obj\Debug\net10.0\ref\FileAndDirectoryApp.dll
